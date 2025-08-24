@@ -3,3 +3,5 @@ bananas
 cherries
 dragon fruits
 figs
+pear
+guava
